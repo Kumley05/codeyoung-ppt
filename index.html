@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Codeyoung Referral PPT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/theme/white.css">
+
+  <style>
+    body { font-family: Arial, sans-serif; }
+
+    /* Slide 3 Funnel Styling */
+    .funnel-slide {
+      display: flex;
+      flex-direction: column;
+      justify-content: center; /* vertical center */
+      align-items: center;
+      height: 100vh; /* full viewport */
+    }
+    .funnel-box {
+      border-radius: 10px;
+      text-align: center;
+      padding: 10px;       /* reduced padding */
+      color: white;
+      width: 220px;        /* smaller width */
+      font-weight: bold;
+      font-size: 14px;     /* smaller font */
+      margin: 5px 0;       /* reduce spacing */
+    }
+    .box-top { background-color: #1E3A8A; }
+    .box-2 { background-color: #3B82F6; }
+    .box-3 { background-color: #60A5FA; }
+    .box-bottom { background-color: #BFDBFE; color: #111; }
+    .arrow { font-size: 1.5em; margin: 0; }
+    .key-insight { text-align: center; margin-top: 15px; font-weight: bold; font-size: 16px; }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1: Title -->
+      <section>
+        <h1>Improving Codeyoung Referrals</h1>
+        <h3>Business Analyst Assignment</h3>
+        <p>Naveen Kumar M</p>
+      </section>
+
+      <!-- Slide 2: Current Situation -->
+      <section>
+        <h2>Current Situation & Diagnosis</h2>
+        <ul>
+          <li>Active students: 10,000</li>
+          <li>Current referrals: 100/month</li>
+          <li>Target referrals: 500+/month</li>
+          <li>Diagnosis: satisfaction, awareness, referral funnel</li>
+        </ul>
+      </section>
+
+      <!-- Slide 3: Vertical Funnel – Fully Visible -->
+   <section>
+  <h2>Referral Funnel – Awareness Bottleneck</h2>
+
+  <div class="funnel-container">
+    <!-- Stage 1: Total Parents -->
+    <div class="funnel-stage top">
+      <span class="funnel-text">Total Active Parents<br>10,000 (100%)</span>
+    </div>
+
+    <!-- Stage 2: Aware -->
+    <div class="funnel-stage stage2">
+      <span class="funnel-text">Aware of Referral<br>3,000 (30%)</span>
+    </div>
+
+    <!-- Stage 3: Initiated -->
+    <div class="funnel-stage stage3">
+      <span class="funnel-text">Initiated Referral<br>300 (10% of aware)</span>
+    </div>
+
+    <!-- Stage 4: Successful -->
+    <div class="funnel-stage bottom">
+      <span class="funnel-text">Successful Referrals<br>100 (1% of total)</span>
+    </div>
+  </div>
+
+  <p class="key-insight">Key Insight: Awareness is the main bottleneck</p>
+
+  <style>
+    .funnel-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;     /* horizontal center */
+      justify-content: center; /* vertical center */
+      height: 70vh;            /* vertical centering with some spacing */
+      margin: 0 auto;
+    }
+
+    .funnel-stage {
+      width: 250px;
+      text-align: center;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 10px 0;
+      margin: 8px 0;           /* gap between stages */
+      clip-path: polygon(0% 0%, 100% 0%, 80% 100%, 20% 100%);
+    }
+
+    .funnel-stage.top {
+      background-color: #1E3A8A;
+      clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 10% 100%);
+    }
+    .funnel-stage.stage2 {
+      background-color: #3B82F6;
+      clip-path: polygon(0% 0%, 100% 0%, 80% 100%, 20% 100%);
+    }
+    .funnel-stage.stage3 {
+      background-color: #60A5FA;
+      clip-path: polygon(0% 0%, 100% 0%, 70% 100%, 30% 100%);
+    }
+    .funnel-stage.bottom {
+      background-color: #BFDBFE;
+      color: #111;
+      clip-path: polygon(0% 0%, 100% 0%, 60% 100%, 40% 100%);
+    }
+
+    .funnel-text {
+      display: block;
+    }
+
+    .key-insight {
+      text-align: center;
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+  </style>
+</section>
+
+      <!-- Slide 4: Solutions -->
+      <section>
+        <h2>Solution Recommendations</h2>
+        <ol>
+          <li><b>In-App / Class Communication:</b> banners, emails, teacher prompts</li>
+          <li><b>Incentivize Early Referral:</b> reward first referral (free class, gift)</li>
+          <li><b>Social Proof / Parent Stories:</b> share success stories on dashboard & emails</li>
+        </ol>
+      </section>
+
+      <!-- Slide 5: Summary -->
+      <section>
+        <h2>Summary & Next Steps</h2>
+        <ul>
+          <li>Awareness is the primary bottleneck</li>
+          <li>Satisfaction is high</li>
+          <li>Target 500+ referrals via campaigns + incentives + social proof</li>
+          <li>Metrics to track: awareness %, action rate %, referral count</li>
+        </ul>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'slide'
+    });
+  </script>
+
+</body>
+</html>
